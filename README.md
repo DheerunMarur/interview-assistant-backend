@@ -17,6 +17,6 @@ FastAPI, PostgreSQL (SQLModel), Qdrant, Gemini API, Cohere Rerank, React (Vite)
 2. `pip install -r requirements.txt`
 3. Copy `.env.example` to `.env` and fill in your keys
 4. `python ingest.py` (one-time: loads the knowledge base into Qdrant)
-5. `fastapi dev main.py`
+5. `uvicorn main:app`
 
 The frontend is in the interview-assistant-frontend repo.
